@@ -247,9 +247,9 @@ export default function App() {
         {info && (
           <div className="flex flex-col gap-10">
             {/* Hero: swatch + name */}
-            <div className="flex flex-col sm:flex-row gap-6 items-start">
+            <div className="flex flex-col md:flex-row gap-6 items-start">
               <div
-                className="w-full sm:w-44 flex-shrink-0 border border-[var(--border)] relative"
+                className="w-full md:w-44 flex-shrink-0 border border-[var(--border)] relative"
                 style={{
                   backgroundColor: info.hex,
                   aspectRatio: '1/1.4',
@@ -288,7 +288,7 @@ export default function App() {
             </div>
 
             {/* Values + Swatches grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <ColorValues info={info} />
 
               <div className="flex flex-col gap-5">
