@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
 @import "tailwindcss";
 
@@ -7,6 +7,7 @@
   --ink: #1C1917;
   --ink-muted: #78716C;
   --border: #E2DDD8;
+  --white: #FFFFFF;
 }
 
 * {
@@ -15,10 +16,30 @@
   padding: 0;
 }
 
+html, body, #root {
+  height: 100%;
+}
+
 body {
   background-color: var(--paper);
   color: var(--ink);
-  font-family: 'Inter', sans-serif;
+  font-family: 'JetBrains Mono', monospace;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.color-transition {
+  transition: background-color 0.4s ease;
+}
+
+/* Scrollbar styling for right panel */
+.content-panel::-webkit-scrollbar {
+  width: 4px;
+}
+.content-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+.content-panel::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
 }
